@@ -1,4 +1,4 @@
-package Assignmentss;
+package Assignments;
 
 import java.util.Stack;
 import java.util.Queue;

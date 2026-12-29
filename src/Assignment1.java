@@ -1,5 +1,5 @@
 
-package assignments;
+package Assignmentss;
 
 import java.util.Arrays;
 import java.util.Random;
